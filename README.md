@@ -1,2 +1,2 @@
-# -Diplomado-T-cnicas-Estad-stica-Miner-a-de-Datos
+# -Diplomado-Tecnicas-Estadistica-Mineria-de-Datos
 Ejercicios de Probabilidad y Estadística
